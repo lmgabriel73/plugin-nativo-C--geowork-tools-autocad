@@ -31,3 +31,15 @@ Plugin nativo compilado em C# (.NET Framework 4.8) para AutoCAD, com interface l
 
 ## Próximos passos
 - Etapa 3: Auditoria topológica (fechamento, duplicados, colineares, órfãos e zoom direto no erro).
+## Compilação e implantação
+
+1. Feche o AutoCAD (`acad.exe`), pois as DLLs em .NET Framework 4.8 ficam travadas em memória enquanto a sessão estiver aberta.
+2. Compile a solução e copie o pacote gerado para a pasta de plugins do AutoCAD:
+
+```powershell
+\$root = "C:\GeoWork Tools for Autocad"
+dotnet build (Join-Path \$root "GeoWorkTools.sln") -c Debug -p:Platform=x64
+Copy-Item (Join-Path \$root "deploy\GeoWorkTools.bundle") "C:\ProgramData\Autodesk\ApplicationPlugins\" -Recurse -Force
+```
+
+3. Reabra o AutoCAD para carregar automaticamente o `GeoWorkTools.bundle`.
