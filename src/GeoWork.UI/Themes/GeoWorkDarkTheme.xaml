@@ -1,0 +1,49 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <SolidColorBrush x:Key="GwBgBrush" Color="#1E242B" />
+  <SolidColorBrush x:Key="GwCardBrush" Color="#262E37" />
+  <SolidColorBrush x:Key="GwBorderBrush" Color="#36414E" />
+  <SolidColorBrush x:Key="GwTextBrush" Color="#E6EDF3" />
+  <SolidColorBrush x:Key="GwLabelBrush" Color="#9FB0C3" />
+  <SolidColorBrush x:Key="GwTypeMBrush" Color="#EF4444" />
+  <SolidColorBrush x:Key="GwTypePBrush" Color="#38BDF8" />
+  <SolidColorBrush x:Key="GwTypeVBrush" Color="#F59E0B" />
+  <FontFamily x:Key="GwUiFont">Segoe UI</FontFamily>
+  <FontFamily x:Key="GwMonoFont">Consolas, Cascadia Mono, Courier New</FontFamily>
+
+  <Style x:Key="GwCardStyle" TargetType="Border">
+    <Setter Property="Background" Value="{StaticResource GwCardBrush}" />
+    <Setter Property="BorderBrush" Value="{StaticResource GwBorderBrush}" />
+    <Setter Property="BorderThickness" Value="1" />
+    <Setter Property="CornerRadius" Value="4" />
+    <Setter Property="Padding" Value="8" />
+  </Style>
+
+  <Style x:Key="GwLabelStyle" TargetType="TextBlock">
+    <Setter Property="Foreground" Value="{StaticResource GwLabelBrush}" />
+    <Setter Property="FontFamily" Value="{StaticResource GwUiFont}" />
+    <Setter Property="FontSize" Value="11" />
+  </Style>
+
+  <Style x:Key="GwStepButtonStyle" TargetType="Button">
+    <Setter Property="Background" Value="{StaticResource GwCardBrush}" />
+    <Setter Property="Foreground" Value="{StaticResource GwTextBrush}" />
+    <Setter Property="BorderBrush" Value="{StaticResource GwBorderBrush}" />
+    <Setter Property="BorderThickness" Value="1" />
+    <Setter Property="FontFamily" Value="{StaticResource GwUiFont}" />
+    <Setter Property="FontWeight" Value="SemiBold" />
+    <Setter Property="Padding" Value="6,4" />
+    <Setter Property="Margin" Value="0,0,4,0" />
+    <Setter Property="Cursor" Value="Hand" />
+  </Style>
+  <Style x:Key="GwGridHeaderStyle" TargetType="DataGridColumnHeader">
+    <Setter Property="Background" Value="#262E37" />
+    <Setter Property="Foreground" Value="#9FB0C3" />
+    <Setter Property="BorderBrush" Value="#36414E" />
+    <Setter Property="BorderThickness" Value="0,0,1,1" />
+    <Setter Property="Padding" Value="6,4" />
+    <Setter Property="FontFamily" Value="{StaticResource GwUiFont}" />
+    <Setter Property="FontSize" Value="11" />
+    <Setter Property="FontWeight" Value="SemiBold" />
+  </Style>
+</ResourceDictionary>

@@ -1,0 +1,9 @@
+bin/
+obj/
+deploy/
+.vs/
+*.user
+*.suo
+*.db
+*.db-wal
+*.db-shm

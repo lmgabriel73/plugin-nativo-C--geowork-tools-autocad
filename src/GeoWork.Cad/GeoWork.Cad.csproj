@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <UseWPF>true</UseWPF>
+    <LangVersion>10.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <RootNamespace>GeoWork.Cad</RootNamespace>
+    <AssemblyName>GeoWork.Cad</AssemblyName>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>..\..\deploy\GeoWorkTools.bundle\Contents\Win64\</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\GeoWork.Core\GeoWork.Core.csproj" />
+    <ProjectReference Include="..\GeoWork.UI\GeoWork.UI.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="accoremgd"><HintPath>E:\AutoCAD 2022\AutoCAD 2022\accoremgd.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="acdbmgd"><HintPath>E:\AutoCAD 2022\AutoCAD 2022\acdbmgd.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="acmgd"><HintPath>E:\AutoCAD 2022\AutoCAD 2022\acmgd.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="AdWindows"><HintPath>E:\AutoCAD 2022\AutoCAD 2022\AdWindows.dll</HintPath><Private>False</Private></Reference>
+  </ItemGroup>
+</Project>
